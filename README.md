@@ -1,3 +1,3 @@
 # arCady
 
-The homepage for arCady games: https://playarcady.github.io/
+https://playarcady.github.io/
